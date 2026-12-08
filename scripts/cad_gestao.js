@@ -50,6 +50,8 @@ document.getElementById("formcad").addEventListener("submit", async function(eve
 
             method: "POST",
 
+            credentials: "include",
+
             headers: {
                 "Content-Type": "application/json"
             },
