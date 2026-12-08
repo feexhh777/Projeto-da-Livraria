@@ -263,12 +263,24 @@ document
 
 
                 botao.classList.remove(
-                    "bg-blue-600"
+                    "from-purple-700",
+                    "to-purple-600"
                 );
+
+                botao.classList.remove(
+                    "hover:from-purple-800",
+                    "hover:to-purple-500"
+                );
+                
 
 
                 botao.classList.add(
                     "bg-green-600"
+                );
+
+                botao.classList.add(
+                    "hover:from-green-800",
+                    "hover:to-green-500"
                 );
 
 
@@ -284,16 +296,28 @@ document
 
 
                         botao.textContent =
-                            "Registrar empréstimo";
+                            "📚Registrar empréstimo";
 
 
                         botao.classList.remove(
-                            "bg-green-600"
+                            "from-purple-700",
+                              "to-purple-600"
                         );
 
 
                         botao.classList.add(
-                            "bg-blue-600"
+                            "from-purple-700",
+                            "to-purple-600"
+                        );
+
+                        botao.classList.remove(
+                        "hover:from-green-800",
+                        "hover:to-green-500"
+                        );
+
+                         botao.classList.add(
+                        "hover:from-purple-800",
+                        "hover:to-purple-500"
                         );
 
                     },

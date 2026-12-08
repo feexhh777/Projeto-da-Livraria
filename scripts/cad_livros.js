@@ -319,7 +319,7 @@ async function buscarISBN() {
         "Consultando informações do livro...";
 
     mensagem.className =
-        "text-center font-bold mt-5 text-blue-600";
+        "text-center font-bold mt-5 text-green-600";
 
 
     resultado.classList.add("hidden");
@@ -748,7 +748,7 @@ async function cadastrarPorISBN() {
 
 
             botao.classList.add(
-                "bg-blue-600"
+                "bg-green-600"
             );
 
 
@@ -787,7 +787,7 @@ async function cadastrarPorISBN() {
 
 
                 botao.classList.remove(
-                    "bg-blue-600"
+                    "bg-purple-600"
                 );
 
 
