@@ -265,8 +265,8 @@ async function(event) {
 
 
             botao.classList.remove(
-                "from-blue-600",
-                "to-blue-700"
+                "from-purple-600",
+                "to-purple-700"
             );
 
 
